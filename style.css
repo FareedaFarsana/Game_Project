@@ -1,0 +1,275 @@
+:root {
+  --bg-color: #020617;
+  --card-color: #111827;
+  --heading-color: #A78BFA;
+  --button-color: #22D3EE;
+  --button-hover: #06B6D4;
+  --text-color: #E5E7EB;
+}
+body{
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle at top, #1e293b, #020617);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Round 1 */
+.game-container{
+    padding: 1.5rem;
+    border-radius: 20px;
+    text-align: center;
+    width: 26.25rem;
+    margin-top: 5rem;
+    background: linear-gradient(145deg, #1e293b, #020617);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.7);
+}
+.card-inner{
+    background: rgba(30, 41, 59, 0.9);
+    border-radius: 14px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+}
+h1{
+    color: #A78BFA;
+    margin-bottom: 1.2rem;
+}
+h2{
+    color: #E5E7EB;
+    margin-bottom: 0.3rem;
+}
+h3{
+    color: #06B6D4;
+    margin: 0;
+}
+p{
+    color: #cbd5f5;
+    font-size: 0.95rem;
+}
+
+.pattern{
+    font-size: 2.5rem;
+    margin: 1rem 0;
+    letter-spacing: 0.15rem;
+    color: #A78BFA;
+}
+.triangle{
+    width: 0;
+    height: 0;
+    display: inline-block;
+}
+.triangle-lg{
+    border-left: 0.5em solid transparent;
+    border-right: 0.5em solid transparent;
+    border-bottom: 1em solid #A78BFA;
+    margin: 0 0.4em;
+    transform: translateY(0.1em);
+}
+.triangle-sm{
+    border-left: 0.5em solid transparent;
+    border-right: 0.5em solid transparent;
+    border-bottom: 0.85em solid #000;
+    margin-right: 0.4em;
+    transform: translateY(0.05em);
+}
+.options{
+    display: flex;
+    justify-content: space-between;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+button{
+    flex: 1;
+    background: linear-gradient(to bottom, #22D3EE, #0891b2);
+    color: #022c22;
+    border: none;
+    padding: 0.6rem;
+    border-radius: 0.2rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+button:hover{
+    background: linear-gradient(to bottom, #06B6D4, #0891b2);
+    transform: translateY(-2px);
+}
+
+/* divider line */
+.divider{
+    height: 2px;
+    background: rgba(255,255,255,0.1);
+    margin: 1.5rem 0;
+}
+#message{
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+/* Round 2 */
+input{
+    padding: 0.6rem;
+    margin: 1rem 1rem;
+    border-radius: 0.4rem;
+    border: 1px solid rgba(255,255,255,0.2);
+    text-align: center;
+    font-size: 1rem;
+    background-color: #020617;
+    color: #E5E7EB;
+    outline: none;
+}
+input::placeholder{
+    color: #94a3b8;
+}
+input:focus{
+    border-color: #22D3EE;
+    box-shadow: 0 0 6px rgba(34,211,238,0.6);
+}
+
+.sub-card{
+    background: rgba(30, 41, 59, 0.85);
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+     box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08);
+}
+
+#round2Message{
+    font-weight: bold;
+    margin-top: 0.8rem;
+
+}
+
+/* final screen */
+#finalScreen h1{
+    color: #22c55e;
+}
+
+#finalScreen button{
+    margin-top: 1rem;
+    padding: 0.7rem 1.2rem;
+}
+
+
+/* responsive */
+@media (max-width: 480px){
+    body {
+    padding: 1rem;
+    height: auto;
+  }
+
+  .game-container {
+    width: 100%;
+    margin-top: 1.5rem;
+    padding: 1rem;
+  }
+
+  .card-inner {
+    padding: 1.2rem;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+  }
+
+  p {
+    font-size: 0.85rem;
+  }
+
+  /* 🔹 Fix pattern size */
+  .pattern {
+    font-size: 1.9rem;
+    letter-spacing: 0.1rem;
+  }
+
+  /* 🔹 Stack buttons vertically */
+  .options {
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  button {
+    width: 100%;
+    font-size: 0.95rem;
+    padding: 0.7rem;
+  }
+}
+
+/* for small mobile */
+@media (max-width: 320px) {
+
+  body {
+    padding: 0.5rem;
+  }
+
+  .game-container {
+    width: 100%;
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border-radius: 14px;
+  }
+
+  .card-inner {
+    padding: 1.2rem;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+  }
+
+  h2 {
+    font-size: 1rem;
+  }
+
+  p {
+    font-size: 0.85rem;
+  }
+
+  /* 🔲 SHAPES */
+  .pattern {
+    font-size: 1.5rem;   /* fixes square size */
+    letter-spacing: 0.08rem;
+  }
+
+  /* 🔺 Triangle scaling */
+  .triangle-lg {
+    border-left: 0.35em solid transparent;
+    border-right: 0.35em solid transparent;
+    border-bottom: 0.7em solid #A78BFA;
+  }
+
+  .triangle-sm {
+    border-left: 0.3em solid transparent;
+    border-right: 0.3em solid transparent;
+    border-bottom: 0.6em solid #000;
+  }
+
+  /* 🔘 Buttons stack better */
+  .options {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  button {
+    font-size: 0.9rem;
+    padding: 0.55rem;
+  }
+
+  input {
+    width: 100%;
+    margin: 0.8rem 0;
+    font-size: 0.9rem;
+  }
+}
+
+
